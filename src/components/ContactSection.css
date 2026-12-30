@@ -1,7 +1,9 @@
+
 .contact-editorial {
   --contact-black: #000000;
   --contact-botticelli: #C5DED8;
   --contact-lemon: #FFF8CA;
+
   display: flex;
   min-height: 580px;
   padding: clamp(72px, 10vw, 150px) clamp(24px, 7vw, 104px);
@@ -108,6 +110,8 @@
   color: #E8DFC5;
 }
 
+
+/* TABLET */
 @media (max-width: 760px) {
   .contact-editorial {
     padding: 72px 24px;
@@ -120,21 +124,33 @@
   }
 }
 
+
+/* SMALL MOBILE */
 @media (max-width: 360px) {
   .contact-editorial {
     padding-inline: 18px;
   }
-
 }
 
+
+/* MOBILE ONLY */
 @media (max-width: 640px) {
+
+  .contact-footer-background {
+    width: 100%;
+    min-height: 100svh;
+  }
+
   .contact-editorial {
     width: 100%;
-    min-height: 360px;
+    min-height: 100svh;
+    box-sizing: border-box;
     padding: 44px clamp(18px, 6vw, 24px);
   }
 
   .contact-editorial-inner {
+    width: 100%;
+    min-height: calc(100svh - 88px);
     align-items: center;
     justify-content: center;
     text-align: center;
@@ -142,15 +158,17 @@
 
   .contact-editorial-heading {
     align-items: center;
+    justify-content: center;
     max-width: 100%;
     font-size: clamp(42px, 9.5vw, 48px);
+    text-align: center;
   }
 
   .contact-editorial-connect {
     align-self: center;
     justify-items: center;
     gap: 18px;
-    margin-top: 28px;
+    margin-top: 40px;
     padding-top: 0;
   }
 
@@ -159,6 +177,7 @@
   }
 
   .contact-editorial-icons {
+    justify-content: center;
     gap: 26px;
   }
 
@@ -173,8 +192,74 @@
   }
 }
 
+
+/* REDUCED MOTION */
 @media (prefers-reduced-motion: reduce) {
   .contact-editorial-icons a {
     transition: none;
+  }
+}
+
+
+/* FULL SCREEN CONTACT - MOBILE ONLY */
+@media screen and (max-width: 640px) {
+
+  #contact.contact-editorial {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    min-height: 100svh;
+    box-sizing: border-box;
+
+    /* Prevent parent flex layout from shrinking the section */
+    flex: 0 0 100svh;
+
+    padding: 24px;
+  }
+
+  #contact .contact-editorial-inner {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    flex: 1;
+
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  #contact .contact-editorial-heading {
+    align-items: center;
+    text-align: center;
+    font-size: clamp(42px, 10vw, 50px);
+  }
+
+  #contact .contact-editorial-connect {
+    align-self: center;
+    justify-items: center;
+    margin-top: 45px;
+    padding-top: 0;
+    gap: 20px;
+  }
+
+  #contact .contact-editorial-connect p {
+    font-size: 15px;
+  }
+
+  #contact .contact-editorial-icons {
+    justify-content: center;
+    gap: 32px;
+  }
+
+  #contact .contact-editorial-icons a {
+    width: 64px;
+    height: 64px;
+  }
+
+  #contact .contact-editorial-icons svg {
+    width: 40px;
+    height: 40px;
   }
 }
