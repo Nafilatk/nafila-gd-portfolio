@@ -183,6 +183,18 @@
   .editorial-description { font-size: 9px; }
 }
 
+@media (max-device-width: 820px) {
+  .editorial-hero {
+    height: 62.5vw;
+    min-height: 62.5vw;
+  }
+
+  .editorial-hero-image {
+    bottom: -7.5vw;
+    width: 125vw;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .editorial-hero { animation: none; }
   .editorial-title { transition: none; }

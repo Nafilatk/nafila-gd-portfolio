@@ -355,6 +355,12 @@
   }
 }
 
+@media (max-device-width: 820px) {
+  .works-editorial {
+    height: 62.5vw;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .works-gallery-track {
     display: block;
