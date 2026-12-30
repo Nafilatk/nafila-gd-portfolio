@@ -127,6 +127,52 @@
 
 }
 
+@media (max-width: 640px) {
+  .contact-editorial {
+    width: 100%;
+    min-height: 360px;
+    padding: 44px clamp(18px, 6vw, 24px);
+  }
+
+  .contact-editorial-inner {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .contact-editorial-heading {
+    align-items: center;
+    max-width: 100%;
+    font-size: clamp(42px, 9.5vw, 48px);
+  }
+
+  .contact-editorial-connect {
+    align-self: center;
+    justify-items: center;
+    gap: 18px;
+    margin-top: 28px;
+    padding-top: 0;
+  }
+
+  .contact-editorial-connect p {
+    font-size: 13px;
+  }
+
+  .contact-editorial-icons {
+    gap: 26px;
+  }
+
+  .contact-editorial-icons a {
+    width: 56px;
+    height: 56px;
+  }
+
+  .contact-editorial-icons svg {
+    width: 34px;
+    height: 34px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .contact-editorial-icons a {
     transition: none;
