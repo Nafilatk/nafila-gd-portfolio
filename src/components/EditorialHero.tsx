@@ -4,12 +4,11 @@ export default function EditorialHero() {
   return (
     <section className="editorial-hero" id="hero" aria-labelledby="editorial-title">
       <div className="editorial-topline">
-        <p>Independent designer <span>·</span> 2026</p>
-        <p>Visual stories, thoughtfully made</p>
+        <p>Independent creative <span>·</span> 2026</p>
+        <p>From thought to form.</p>
       </div>
 
       <div className="editorial-title-wrap">
-        <p className="editorial-index" aria-hidden="true">01 / PORTFOLIO</p>
         <h1 id="editorial-title" className="editorial-title">Portfolio</h1>
       </div>
 
@@ -20,15 +19,10 @@ export default function EditorialHero() {
           <p className="editorial-description">Shaping thoughtful ideas into distinct visual experiences.</p>
         </div>
         <div className="editorial-copy editorial-copy-right">
-          <p className="editorial-kicker">Designed by</p>
+          <p className="editorial-kicker">The creative behind</p>
           <p className="editorial-name">Nafila TK</p>
           <p className="editorial-description">Graphic designer<br />&amp; social media manager</p>
         </div>
-      </div>
-
-      <div className="editorial-footer">
-        <p>Selected works <span>—</span> 2026</p>
-        <p>Kerala, India</p>
       </div>
 
       <img

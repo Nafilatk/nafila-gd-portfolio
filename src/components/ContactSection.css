@@ -86,7 +86,7 @@
 }
 
 .contact-editorial-icons a:last-child {
-  color: var(--contact-botticelli);
+  color: #E8DFC5;
 }
 
 .contact-editorial-icons svg {
@@ -102,6 +102,10 @@
 
 .contact-editorial-icons a:focus-visible {
   color: var(--contact-lemon);
+}
+
+.contact-editorial-icons a:last-child:focus-visible {
+  color: #E8DFC5;
 }
 
 @media (max-width: 760px) {

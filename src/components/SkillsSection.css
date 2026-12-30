@@ -62,8 +62,8 @@
   z-index: 1;
   display: grid;
   place-items: center;
-  width: 100px;
-  height: 100px;
+  width: 96px;
+  height: 96px;
   padding: 0;
   border: 0;
   color: var(--skill-glow);
@@ -131,48 +131,36 @@
 .skill-orb--photoshop {
   top: 25%;
   left: 17%;
-  width: 82px;
-  height: 82px;
   --float-delay: -.8s;
 }
 
 .skill-orb--illustrator {
   top: 12%;
   right: 17%;
-  width: 102px;
-  height: 102px;
   --float-delay: -2.4s;
 }
 
 .skill-orb--lightroom {
   top: 48%;
   left: 5%;
-  width: 96px;
-  height: 96px;
   --float-delay: -1.6s;
 }
 
 .skill-orb--canva {
   top: 45%;
   right: 5%;
-  width: 104px;
-  height: 104px;
   --float-delay: -3.2s;
 }
 
 .skill-orb--capcut {
   bottom: 6%;
   left: 22%;
-  width: 92px;
-  height: 92px;
   --float-delay: -5s;
 }
 
 .skill-orb--figma {
   right: 22%;
   bottom: 7%;
-  width: 74px;
-  height: 74px;
   --float-delay: -6.4s;
 }
 
@@ -220,43 +208,31 @@
   .skill-orb--photoshop {
     top: 24%;
     left: 5%;
-    width: 56px;
-    height: 56px;
   }
 
   .skill-orb--illustrator {
     top: 13%;
     right: 5%;
-    width: 68px;
-    height: 68px;
   }
 
   .skill-orb--lightroom {
     top: 48%;
     left: 1%;
-    width: 62px;
-    height: 62px;
   }
 
   .skill-orb--canva {
     top: 47%;
     right: 1%;
-    width: 64px;
-    height: 64px;
   }
 
   .skill-orb--capcut {
     bottom: 5%;
     left: 13%;
-    width: 60px;
-    height: 60px;
   }
 
   .skill-orb--figma {
     right: 13%;
     bottom: 5%;
-    width: 52px;
-    height: 52px;
   }
 
   .skill-orb-name {
