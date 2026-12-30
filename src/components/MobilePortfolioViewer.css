@@ -1,0 +1,742 @@
+.mobile-portfolio-viewer,
+.portfolio-viewer-toolbar,
+.portfolio-viewer-pages,
+.portfolio-viewer-controls,
+.portfolio-pdf-page,
+.pdf-page-sheet {
+  display: contents;
+}
+
+.mobile-experience-page {
+  display: none;
+}
+
+.route-footer,
+.project-detail-cover,
+.project-detail-copy-page,
+.project-final-page {
+  display: contents;
+}
+
+.project-footer-page {
+  display: none;
+}
+
+.portfolio-viewer-toolbar,
+.portfolio-viewer-controls {
+  display: none;
+}
+
+@media (max-width: 820px) {
+  .portfolio-main {
+    width: 100%;
+    height: 100svh;
+    min-height: 100svh;
+    overflow: hidden;
+    background: #080808;
+  }
+
+  .app > main.project-detail-main {
+    width: 100%;
+    height: 100svh;
+    min-height: 100svh;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .project-route-footer {
+    display: none;
+  }
+
+  .mobile-portfolio-viewer {
+    display: grid;
+    width: 100%;
+    height: 100svh;
+    min-height: 100svh;
+    grid-template-rows: 40px minmax(0, 1fr) 52px;
+    overflow: hidden;
+    color: #E8DFC5;
+    background: #080808;
+  }
+
+  .portfolio-viewer-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0 12px;
+    border-bottom: 1px solid rgb(232 223 197 / 12%);
+    color: #E8DFC5;
+    font-size: 7px;
+    font-weight: 700;
+    letter-spacing: .14em;
+  }
+
+  .portfolio-viewer-toolbar p {
+    margin: 0;
+  }
+
+  .portfolio-viewer-toolbar p:nth-child(2) {
+    margin-left: auto;
+    color: rgb(197 222 216 / 66%);
+    font-size: 6px;
+  }
+
+  .portfolio-viewer-toolbar p span {
+    padding: 0 4px;
+    color: #C5DED8;
+  }
+
+  .portfolio-fullscreen-button {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    flex: 0 0 30px;
+    place-items: center;
+    border: 1px solid rgb(232 223 197 / 18%);
+    border-radius: 50%;
+    color: #E8DFC5;
+    background: transparent;
+  }
+
+  .portfolio-fullscreen-button:focus-visible,
+  .portfolio-viewer-controls button:focus-visible,
+  .portfolio-viewer-pages:focus-visible {
+    outline: 1px solid #E8DFC5;
+    outline-offset: 3px;
+  }
+
+  .portfolio-viewer-pages {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    align-items: stretch;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    touch-action: pan-x pinch-zoom;
+  }
+
+  .portfolio-viewer-pages::-webkit-scrollbar {
+    display: none;
+  }
+
+  .portfolio-pdf-page {
+    display: grid;
+    width: 100%;
+    min-width: 100%;
+    height: 100%;
+    flex: 0 0 100%;
+    place-items: center;
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+  }
+
+  .pdf-page-sheet {
+    position: relative;
+    display: block;
+    width: auto;
+    height: min(56.25vw, 100%);
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border: 1px solid rgb(232 223 197 / 16%);
+    background: #000;
+    box-shadow: 0 14px 36px rgb(0 0 0 / 42%);
+    transition: box-shadow 260ms ease, border-color 260ms ease;
+  }
+
+  .pdf-page-sheet > * {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+  }
+
+  .portfolio-viewer-controls {
+    display: grid;
+    grid-template-columns: 38px minmax(24px, 1fr) auto 38px;
+    align-items: center;
+    gap: 8px;
+    padding: 0 12px;
+    border-top: 1px solid rgb(232 223 197 / 12%);
+  }
+
+  .portfolio-viewer-controls button {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border: 1px solid rgb(232 223 197 / 24%);
+    border-radius: 50%;
+    color: #E8DFC5;
+    background: transparent;
+  }
+
+  .portfolio-viewer-controls button:disabled {
+    color: rgb(197 222 216 / 30%);
+    border-color: rgb(197 222 216 / 12%);
+  }
+
+  .portfolio-page-progress {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+
+  .portfolio-page-progress span {
+    height: 2px;
+    flex: 1;
+    background: rgb(197 222 216 / 24%);
+    transition: background-color 200ms ease;
+  }
+
+  .portfolio-page-progress span.is-current {
+    background: #E8DFC5;
+  }
+
+  .portfolio-page-count {
+    min-width: 43px;
+    color: #E8DFC5;
+    font-size: 9px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .12em;
+    text-align: center;
+  }
+
+  .mobile-experience-page {
+    display: grid;
+  }
+
+  .project-footer-page {
+    display: grid;
+  }
+
+  .desktop-experience {
+    display: none;
+  }
+
+  .pdf-page-sheet .editorial-hero {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: 3px;
+    padding: 8px 10px 6px;
+  }
+
+  .pdf-page-sheet .editorial-topline {
+    gap: 6px;
+    font-size: clamp(5px, 1.35vw, 7px);
+  }
+
+  .pdf-page-sheet .editorial-title-wrap {
+    align-self: center;
+    padding: 0;
+    transform: none;
+  }
+
+  .pdf-page-sheet .editorial-title {
+    font-size: clamp(38px, 17vw, 72px);
+    letter-spacing: -.09em;
+  }
+
+  .pdf-page-sheet .editorial-details {
+    gap: 8px;
+    padding: 0;
+  }
+
+  .pdf-page-sheet .editorial-copy {
+    max-width: 45%;
+  }
+
+  .pdf-page-sheet .editorial-kicker {
+    margin-bottom: 3px;
+    font-size: 5px;
+    letter-spacing: .1em;
+  }
+
+  .pdf-page-sheet .editorial-copy h2,
+  .pdf-page-sheet .editorial-name {
+    font-size: clamp(10px, 2.8vw, 15px);
+  }
+
+  .pdf-page-sheet .editorial-description {
+    margin-top: 3px;
+    font-size: clamp(5px, 1.45vw, 7px);
+    line-height: 1.25;
+  }
+
+  .pdf-page-sheet .editorial-hero-image {
+    bottom: 0;
+    width: 100%;
+    max-width: 100%;
+    transform: translateX(-50%);
+    animation: none;
+  }
+
+  .pdf-page-sheet .about-editorial {
+    width: 100%;
+    height: 100%;
+    padding: 6px;
+  }
+
+  .pdf-page-sheet .about-editorial-frame {
+    width: 100%;
+    height: calc(100% - 8px);
+    min-height: 0;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, .8fr);
+    gap: 8px;
+    padding: 6px;
+  }
+
+  .pdf-page-sheet .about-editorial-index {
+    margin-bottom: 5px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .about-editorial-title {
+    margin-bottom: 7px;
+    font-size: clamp(12px, 3.8vw, 18px);
+  }
+
+  .pdf-page-sheet .about-editorial-body p {
+    margin-bottom: 4px;
+    font-size: clamp(5px, 1.55vw, 7px);
+    line-height: 1.3;
+  }
+
+  .pdf-page-sheet .about-editorial-portrait {
+    width: 100%;
+    max-height: 100%;
+    justify-self: center;
+    align-self: center;
+  }
+
+  .pdf-page-sheet .works-editorial {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+  }
+
+  .pdf-page-sheet .project-detail-cover {
+    display: grid;
+    grid-template-rows: auto auto minmax(0, 1fr);
+    gap: 5px;
+    padding: 8px;
+  }
+
+  .pdf-page-sheet .project-detail-cover .back-link {
+    gap: 3px;
+    margin: 0;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .project-detail-cover .back-link svg {
+    width: 8px;
+    height: 8px;
+  }
+
+  .pdf-page-sheet .project-header .eyebrow {
+    margin: 0 0 3px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .project-header h1 {
+    margin: 0;
+    font-size: clamp(14px, 4.5vw, 21px);
+    line-height: 1;
+    overflow-wrap: anywhere;
+  }
+
+  .pdf-page-sheet .detail-image {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+
+  .portfolio-viewer-pages .project-detail-grid {
+    display: contents;
+  }
+
+  .pdf-page-sheet .project-detail-copy-page {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: center;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .pdf-page-sheet .project-detail-copy-page article {
+    min-width: 0;
+    font-size: clamp(5px, 1.5vw, 7px);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .pdf-page-sheet .project-detail-copy-page .eyebrow {
+    margin-bottom: 4px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .project-detail-copy-page ul,
+  .pdf-page-sheet .project-detail-copy-page ol {
+    padding-left: 9px;
+  }
+
+  .pdf-page-sheet .project-final-page {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 6px;
+    padding: 7px;
+  }
+
+  .pdf-page-sheet .project-final-page .final-design {
+    min-width: 0;
+    padding: 0;
+  }
+
+  .pdf-page-sheet .project-final-page .final-design .eyebrow,
+  .pdf-page-sheet .project-final-page .outcome .eyebrow {
+    margin-bottom: 4px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .project-final-page .final-design div {
+    aspect-ratio: 1.8;
+  }
+
+  .pdf-page-sheet .project-final-page .final-design span {
+    padding: 3px 4px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .project-final-page .outcome {
+    min-width: 0;
+    padding: 8px;
+  }
+
+  .pdf-page-sheet .project-final-page .outcome p:last-child {
+    font-size: clamp(6px, 1.8vw, 8px);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .pdf-page-sheet .project-related-page {
+    width: 100%;
+    height: 100%;
+    padding: 9px;
+  }
+
+  .pdf-page-sheet .project-related-page .section-heading {
+    margin-bottom: 5px;
+  }
+
+  .pdf-page-sheet .project-related-page .eyebrow {
+    margin-bottom: 3px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .project-related-page .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .pdf-page-sheet .project-related-page .project-image {
+    aspect-ratio: 1.8;
+  }
+
+  .pdf-page-sheet .project-related-page .project-image img {
+    object-fit: contain;
+  }
+
+  .pdf-page-sheet .project-related-page .project-arrow {
+    top: 3px;
+    right: 3px;
+    width: 15px;
+    height: 15px;
+  }
+
+  .pdf-page-sheet .project-related-page .project-arrow svg {
+    width: 8px;
+    height: 8px;
+  }
+
+  .pdf-page-sheet .project-related-page .project-meta {
+    gap: 3px;
+    padding-top: 4px;
+  }
+
+  .pdf-page-sheet .project-related-page .project-meta p {
+    margin-bottom: 2px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .project-related-page .project-meta h3 {
+    font-size: clamp(7px, 2vw, 9px);
+  }
+
+  .pdf-page-sheet .project-related-page .project-meta > span {
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet.project-footer-sheet {
+    display: grid;
+    place-items: center;
+  }
+
+  .pdf-page-sheet.project-footer-sheet .site-footer {
+    width: 100%;
+  }
+
+  .pdf-page-sheet .works-editorial-heading {
+    top: 7px;
+    left: 8px;
+  }
+
+  .pdf-page-sheet .works-editorial-heading .eyebrow {
+    margin-bottom: 3px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .works-editorial-heading h2 {
+    font-size: clamp(10px, 3.2vw, 14px);
+  }
+
+  .pdf-page-sheet .works-gallery-set {
+    width: 100%;
+    flex-basis: 100%;
+  }
+
+  .pdf-page-sheet .works-gallery-track {
+    width: 100%;
+  }
+
+  .pdf-page-sheet .works-gallery-panel {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    gap: 2px;
+  }
+
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(1) { grid-column: 1; grid-row: 1 / span 3; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(2) { grid-column: 8; grid-row: 1 / span 2; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(3) { grid-column: 2 / span 2; grid-row: 1; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(4) { grid-column: 4 / span 2; grid-row: 1; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(5) { grid-column: 6 / span 2; grid-row: 1 / span 2; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(6) { grid-column: 2; grid-row: 2; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(7) { grid-column: 3; grid-row: 2; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(8) { grid-column: 4; grid-row: 2; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(9) { grid-column: 5; grid-row: 2; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(10) { grid-column: 2; grid-row: 3; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(11) { grid-column: 3; grid-row: 3; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(12) { grid-column: 4; grid-row: 3; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(13) { grid-column: 5; grid-row: 3; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(14) { grid-column: 6; grid-row: 3; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(15) { grid-column: 7; grid-row: 3; }
+  .pdf-page-sheet .works-gallery-panel .works-gallery-tile:nth-child(16) { grid-column: 8; grid-row: 3; }
+
+  .pdf-page-sheet .works-gallery-tile img {
+    object-fit: contain;
+  }
+
+  .pdf-page-sheet .skills-section {
+    width: 100%;
+    height: 100%;
+    padding: 7px;
+  }
+
+  .pdf-page-sheet .skills-shell {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    gap: 2px;
+    padding: 5px;
+  }
+
+  .pdf-page-sheet .skills-heading {
+    margin: 0;
+  }
+
+  .pdf-page-sheet .skills-heading .eyebrow {
+    margin-bottom: 3px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .skills-heading h2 {
+    max-width: 80%;
+    font-size: clamp(11px, 3.5vw, 16px);
+    line-height: 1;
+  }
+
+  .pdf-page-sheet .skills-universe {
+    height: auto;
+    min-height: 0;
+    flex: 1;
+  }
+
+  .pdf-page-sheet .skills-center-image {
+    width: clamp(72px, 24vw, 110px);
+  }
+
+  .pdf-page-sheet .skill-orb {
+    width: clamp(18px, 5vw, 24px);
+    height: clamp(18px, 5vw, 24px);
+  }
+
+  .pdf-page-sheet .skill-orb-name {
+    top: calc(100% + 2px);
+    max-width: 62px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .experience-preview {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    flex-direction: column;
+    padding: 7px;
+  }
+
+  .pdf-page-sheet .experience-preview .section-heading {
+    margin-bottom: 5px;
+  }
+
+  .pdf-page-sheet .experience-preview .eyebrow {
+    margin-bottom: 3px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .experience-preview-title {
+    max-width: 90%;
+    font-size: clamp(11px, 3.5vw, 16px);
+    line-height: 1;
+  }
+
+  .pdf-page-sheet .experience-list {
+    display: grid;
+    min-height: 0;
+    flex: 1;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+  }
+
+  .pdf-page-sheet .experience-item {
+    grid-template-columns: 14px minmax(0, 1fr);
+    gap: 4px;
+    min-height: 0;
+    padding: 4px 0;
+  }
+
+  .pdf-page-sheet .experience-number {
+    padding-top: 2px;
+    font-size: 5px;
+  }
+
+  .pdf-page-sheet .experience-main h2 {
+    margin-bottom: 2px;
+    font-size: clamp(9px, 2.8vw, 13px);
+    line-height: 1;
+  }
+
+  .pdf-page-sheet .designation {
+    font-size: clamp(5px, 1.55vw, 7px);
+    line-height: 1.1;
+  }
+
+  .pdf-page-sheet .experience-responsibilities {
+    margin-top: 2px;
+    font-size: clamp(4px, 1.3vw, 6px);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+
+  .pdf-page-sheet .contact-footer-background {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+  }
+
+  .pdf-page-sheet .contact-editorial {
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+    padding: 12px 14px;
+  }
+
+  .pdf-page-sheet .contact-editorial-heading {
+    font-size: clamp(18px, 5.5vw, 26px);
+  }
+
+  .pdf-page-sheet .contact-editorial-connect {
+    gap: 4px;
+    padding-top: 8px;
+  }
+
+  .pdf-page-sheet .contact-editorial-connect p {
+    font-size: 6px;
+  }
+
+  .pdf-page-sheet .contact-editorial-icons {
+    gap: 8px;
+  }
+
+  .pdf-page-sheet .contact-editorial-icons a {
+    width: 22px;
+    height: 22px;
+  }
+
+  .pdf-page-sheet .contact-editorial-icons svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .pdf-page-sheet .site-footer {
+    min-height: 25px;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3px;
+    padding: 4px 8px;
+    font-size: 5px;
+    letter-spacing: .05em;
+  }
+
+  .pdf-page-sheet .footer-message {
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: center;
+    text-align: center;
+  }
+
+  .pdf-page-sheet .footer-top-link {
+    grid-column: auto;
+    grid-row: auto;
+    gap: 2px;
+  }
+
+  .pdf-page-sheet .footer-top-link svg {
+    width: 8px;
+    height: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-viewer-pages {
+    scroll-behavior: auto;
+  }
+
+  .pdf-page-sheet,
+  .portfolio-page-progress span {
+    transition: none;
+  }
+}
